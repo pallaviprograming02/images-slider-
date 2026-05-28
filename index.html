@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Slider Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">TravelGlide</a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#popular">Popular</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="slider" aria-label="Image slider">
+        <div class="slides">
+          <article class="slide active" style="background-image: url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80');">
+            <div class="slide-info">
+              <span>Featured Destination</span>
+              <h1>Alpine Morning Escape</h1>
+              <p>Explore silent mountains, crisp air, and scenic trails with a journey built for adventure.</p>
+              <a class="slide-btn" href="#popular">Discover More</a>
+            </div>
+          </article>
+
+          <article class="slide" style="background-image: url('https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=1200&q=80');">
+            <div class="slide-info">
+              <span>City Lights</span>
+              <h1>Midnight Skylines</h1>
+              <p>Experience vibrant streets and glowing views with our curated city adventure package.</p>
+              <a class="slide-btn" href="#gallery">View Gallery</a>
+            </div>
+          </article>
+
+          <article class="slide" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80');">
+            <div class="slide-info">
+              <span>Beach Vibes</span>
+              <h1>Coastal Sunset Journey</h1>
+              <p>Relax by golden sands and gentle waves while the sky paints itself in warm colors.</p>
+              <a class="slide-btn" href="#contact">Book Now</a>
+            </div>
+          </article>
+
+          <article class="slide" style="background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80&crop=entropy');">
+            <div class="slide-info">
+              <span>Forest Trails</span>
+              <h1>Hidden Woods Retreat</h1>
+              <p>Hike through lush forests and find calm with a premium nature getaway.</p>
+              <a class="slide-btn" href="#popular">Learn More</a>
+            </div>
+          </article>
+        </div>
+
+        <button class="slider-btn prev" aria-label="Previous slide">❮</button>
+        <button class="slider-btn next" aria-label="Next slide">❯</button>
+
+        <div class="slider-footer">
+          <div class="progress-bar"><span></span></div>
+          <div class="dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container" id="popular">
+      <div class="section-heading">
+        <span>Popular Places</span>
+        <h2>Travel destinations worth your next adventure</h2>
+      </div>
+
+      <div class="cards-grid">
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=90" alt="Tropical island" />
+          <div>
+            <h3>Island Paradise</h3>
+            <p>Sun-drenched beaches and crystal-clear waters in a luxury seaside escape.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Mountain cabin" />
+          <div>
+            <h3>Mountain Retreat</h3>
+            <p>Cozy cabin stays and panoramic views for the most peaceful weekend away.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="City skyline" />
+          <div>
+            <h3>Urban Escape</h3>
+            <p>Modern city tours, rooftop lounges, and nightlife experiences curated for you.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery container" id="gallery">
+      <div class="section-heading">
+        <span>Gallery</span>
+        <h2>Swipe through beautiful travel moments</h2>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=80" alt="Lakeside cabin" />
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=80" alt="Night city" />
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="Mountains" />
+      </div>
+    </section>
+
+    <section class="contact container" id="contact">
+      <div class="section-heading">
+        <span>Contact</span>
+        <h2>Ready to start your next trip?</h2>
+      </div>
+      <div class="contact-card">
+        <p>Send us a message to plan your personalized travel journey. Fast responses, thoughtful itineraries, and unforgettable destinations.</p>
+        <a class="primary-btn" href="mailto:hello@travelglide.com">hello@travelglide.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 TravelGlide. Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
